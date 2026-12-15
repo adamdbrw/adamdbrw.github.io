@@ -13,7 +13,7 @@
   "orcid": "https://orcid.org/0000-0002-2130-0577"
  },
  "about": "Every factual claim made on adamdbrw.github.io, with sources. status: 'verified' = an independent public source confirms the claim; 'self-reported' = stated by Adam (site, LinkedIn, speaker bios he supplied) and not independently published; partial corroboration is listed in evidence. Notes disclose relationships between Adam and the authors of some sources.",
- "last_checked": "2026-11-20",
+ "last_checked": "2026-12-15",
  "how_to_verify": [
   "Start with the ids in start_here: the strongest independently verified claims.",
   "Open each evidence URL; the 'shows' field says what to look for.",
@@ -819,7 +819,7 @@
    "id": "ec-expert",
    "category": "Roles",
    "status": "self-reported",
-   "claim": "Independent Expert Evaluator for the European Commission since June 2018 (Horizon 2020, Horizon Europe): architecture, feasibility and execution risk of research proposals.",
+   "claim": "Independent Expert Evaluator for the European Commission from June 2018 to 2026 (Horizon 2020, Horizon Europe): architecture, feasibility and execution risk of research proposals.",
    "evidence": [
     {
      "url": "https://www.linkedin.com/in/dabrowskiadam/",
@@ -830,7 +830,7 @@
      "shows": "Warsaw.ai speaker bio names the role"
     }
    ],
-   "note": "The European Commission does not publish evaluator lists by name."
+   "note": "The European Commission does not publish evaluator lists by name. Adam supplied the end year; older biographies describe the role as current."
   },
   {
    "id": "mentoring",
@@ -879,6 +879,18 @@
     {
      "url": "https://vimeo.com/879001753",
      "shows": "ROSCon 2023 talk by 'Adam Dabrowski of Robotec.ai'"
+    }
+   ]
+  },
+  {
+   "id": "robotec-amd",
+   "category": "Career",
+   "status": "verified",
+   "claim": "Robotec.ai joined AMD in December 2026.",
+   "evidence": [
+    {
+     "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/",
+     "shows": "AMD's announcement of 7 December 2026"
     }
    ]
   },
