@@ -638,32 +638,6 @@
    "note": "The case study is public on Robotec.ai's site; his role in it is his own statement."
   },
   {
-   "id": "case-qualcomm",
-   "category": "Customer case studies",
-   "status": "verified",
-   "claim": "Qualcomm: Photorealistic retail simulation for a mobile manipulator restocking shelves; synthetic data and hardware-in-the-loop validation confirmed real-time performance on Qualcomm edge hardware. His role: As CTO, directed the engineering.",
-   "evidence": [
-    {
-     "url": "https://www.robotec.ai/case-studies/high-fidelity-retail-simulation-for-mobile-manipulation-with-qualcomm",
-     "shows": "Robotec.ai's published case study with Qualcomm"
-    }
-   ],
-   "note": "The case study is public on Robotec.ai's site; his role in it is his own statement."
-  },
-  {
-   "id": "case-adi",
-   "category": "Customer case studies",
-   "status": "verified",
-   "claim": "Analog Devices: Digital twin of a semiconductor production bay to validate robotic workflows, human–robot interaction and automation efficiency. His role: As CTO, directed the engineering (RoSi platform).",
-   "evidence": [
-    {
-     "url": "https://www.robotec.ai/case-studies/digital-twin-of-semiconductor-manufacturing",
-     "shows": "Robotec.ai's published case study with Analog Devices"
-    }
-   ],
-   "note": "The case study is public on Robotec.ai's site; his role in it is his own statement."
-  },
-  {
    "id": "case-aws",
    "category": "Customer case studies",
    "status": "verified",
@@ -687,8 +661,8 @@
    "claim": "NVIDIA and Intrinsic: A ROS 2 standard simulation interface for interoperability across simulators, now in NVIDIA Isaac Sim and Gazebo. His role: Proposed the standard and is its lead author.",
    "evidence": [
     {
-     "url": "https://www.robotec.ai/case-studies/new-standard-for-open-source-robotics-simulation",
-     "shows": "Robotec.ai's published case study with NVIDIA and Intrinsic"
+     "url": "https://robotec.ai/blog/robotics/standardizing-simulation-interfaces-for-open-source-robotics",
+     "shows": "Robotec.ai's article on the standard"
     }
    ],
    "note": "The case study is public on Robotec.ai's site; his role in it is his own statement."
