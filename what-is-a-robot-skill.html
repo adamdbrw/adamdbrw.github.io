@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>What is a robot skill? A personal note by Adam Dąbrowski</title>
-<meta name="description" content="A robot skill is a reusable ability that a program or an AI agent can call. Why agents will write such skills, and why they need open, interoperable simulation standards. A personal note by Adam Dąbrowski.">
+<meta name="description" content="A robot skill is a reusable ability that a program or an AI agent can call. Why agents will write such skills, and why they need open source, open standards and interoperable simulation. A personal note by Adam Dąbrowski.">
 <meta name="author" content="Adam Dąbrowski">
 <link rel="canonical" href="https://adamdbrw.github.io/what-is-a-robot-skill.html">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Adam Dąbrowski">
 <meta property="og:title" content="What is a robot skill?">
-<meta property="og:description" content="A robot skill is a reusable ability that a program or an AI agent can call. Why agents will write such skills, and why they need open, interoperable simulation standards. A personal note by Adam Dąbrowski.">
+<meta property="og:description" content="A robot skill is a reusable ability that a program or an AI agent can call. Why agents will write such skills, and why they need open source, open standards and interoperable simulation. A personal note by Adam Dąbrowski.">
 <meta property="og:url" content="https://adamdbrw.github.io/what-is-a-robot-skill.html">
 <meta property="og:locale" content="en_GB">
 <meta property="og:image" content="https://adamdbrw.github.io/img/adam-dabrowski-headshot.jpg">
@@ -24,7 +24,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "What is a robot skill?",
-  "description": "A robot skill is a reusable ability that a program or an AI agent can call. Why agents will write such skills, and why they need open, interoperable simulation standards. A personal note by Adam Dąbrowski.",
+  "description": "A robot skill is a reusable ability that a program or an AI agent can call. Why agents will write such skills, and why they need open source, open standards and interoperable simulation. A personal note by Adam Dąbrowski.",
   "url": "https://adamdbrw.github.io/what-is-a-robot-skill.html",
   "datePublished": "2026-12-15",
   "dateModified": "2026-12-15",
@@ -50,31 +50,24 @@
 <nav class="crumb" aria-label="Breadcrumb"><a href="./">← Adam Dąbrowski</a></nav>
 <h1>What is a robot skill?</h1>
 <p class="sub">A personal note by Adam Dąbrowski</p>
-<p class="lede">A robot skill is a reusable ability that a program or an AI agent can call: pick up this cup, open that door, dock at the charger.</p>
-<p>A <b>task</b>, such as clearing a table, is built from skills. A skill is built from <b>primitives</b>, such as shutting the gripper. A <a href="https://arxiv.org/abs/2203.00538">2022 survey</a> found that most authors agree on these three levels, even if the word "skill" is used <a href="https://arxiv.org/abs/2608.01851">in several other ways</a>.</p>
+<p class="lede">A robot skill is a reusable ability that a program or an AI agent can call: pick up an item with a robot arm, process sensor data for specific insights, dock at the charger.</p>
+<p>Skills can wrap standard robot packages such as navigation or manipulation stacks (e.g. Nav2, MoveIt 2) or trained policies. Skills are usually strung together by an orchestrator, which can be a schedule or a reasoning agent.</p>
 
   <h2>Agents will write the skills</h2>
-  <p>Agents will develop such skills, and they need standardised, interoperable simulations and clear sim-to-real pathways to succeed.</p>
-  <p>Ken Goldberg of UC Berkeley and colleagues describe <a href="https://news.berkeley.edu/2026/11/09/recent-advances-in-ai-are-creating-a-paradigm-shift-for-robotics/">agentic robotics</a>: AI agents write a robot's program, test it in simulation and revise it before it runs on the real robot. My <a href="davos-2026-blueprint-for-physical-ai.html">2026 Davos talk</a> made a related point: what agentic coding did for software, robots will do for physical work. Tools become robot skills, security becomes safety, and validation becomes simulation.</p>
+  <p>Agents will develop such skills, and they need standardised, interoperable simulations and clear sim-to-sim and sim-to-real pathways to succeed.</p>
+  <p>Ken Goldberg of UC Berkeley and colleagues describe <a href="https://news.berkeley.edu/2026/11/09/recent-advances-in-ai-are-creating-a-paradigm-shift-for-robotics/">agentic robotics</a>: AI agents write a robot's program, test it in simulation and revise it before it runs on the real robot. My <a href="davos-2026-blueprint-for-physical-ai.html">2026 Davos talk</a> made a related point: what agentic coding did for software, robots will do for physical work. Tools become robot skills, security translates to safety, and validation is centred on simulation.</p>
 
-  <h2>What should be standard</h2>
-  <ul>
-    <li><b>The skill:</b> what it needs, what it does, and how it reports success or failure.</li>
-    <li><b>The simulation:</b> the same <a href="ros-simulation-interfaces.html">controls</a> and the same <a href="rep-158-openusd.html">robots and objects</a>, whichever simulator runs the test.</li>
-    <li><b>The path to a real robot:</b> what was tested in simulation, and what still has to be checked on the robot itself.</li>
-  </ul>
-  <p>I am lead author of the two standards linked here. They are a start, not the whole answer.</p>
-  <p>Passing in simulation does not prove that a skill is safe. A system must be safe even with the dumbest AI in charge.</p>
-
-  <h2>Open source, and global</h2>
-  <p>None of this should depend on one robot or one vendor. Manufacturing has <a href="https://arxiv.org/abs/2209.09632">worked on skill models</a> for years, but as far as I know, no standard for describing robot skills is widely used yet. One should be developed in the open and proven in working code.</p>
+  <h2>Open source</h2>
+  <p>Open source is essential here. When agents write robot skills, people must be able to read them, run them and fix them. A skill locked inside one vendor's product is hard for anyone else to check or improve.</p>
+  <p>Much of robotics already works this way. ROS 2, <a href="https://nav2.org/">Nav2</a> and <a href="https://moveit.ai/">MoveIt 2</a> are open, and they run on many different robots. Simulation is following: I am lead author of two open standards, for <a href="ros-simulation-interfaces.html">controlling simulators</a> and for <a href="rep-158-openusd.html">describing robots and objects</a>.</p>
+  <p>Skills are the missing piece. As far as I know, no standard for describing them is widely used yet. One should be developed in the open, without any vendor lock-in. It should say what a skill needs, what it does and how it reports success or failure. And it should be proven in code: open implementations on different robots and simulators, with shared tests that anyone can run.</p>
   <p>I lead the Simulations &amp; Standards working group in <a href="https://www.cost.eu/actions/CA25178/">API-Net</a>, a COST Action (a European research network). One of its <a href="https://e-services.cost.eu/files/domain_files/CA/Action_CA25178/mou/CA25178-e.pdf">stated objectives</a> is to develop and promote standards and protocols that "enable agentic AI systems to work across different robotic platforms, middleware systems, and use cases".</p>
 
   <h2>About this page</h2>
-  <p>robotskills.ai is my personal domain, which I have owned since May 2025. This page is not commercial and is not connected to any product or company with a similar name. It speaks only for me, not for API-Net or any company, and endorses no product.</p>
+  <p>robotskills.ai is my personal domain, which I have owned since May 2025. This page is not commercial and is not connected to any product or company with a similar name. Views expressed here are personal.</p>
+
 <footer>
   <p>By <a href="./">Adam Dąbrowski</a> · <a href="sources.html">Sources</a> · Last updated <time datetime="2026-12-15">15 December 2026</time>.</p>
-  <p>This is my personal website. The views here are my own, not my employer's.</p>
 </footer>
 </main>
 </body>
