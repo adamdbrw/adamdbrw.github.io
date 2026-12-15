@@ -15,6 +15,7 @@
 - Education and languages: MSc in Information Technology, University of Warsaw; Polish, English, German.
 
 ## Pages
+- [What is a robot skill?](https://adamdbrw.github.io/what-is-a-robot-skill.html): a personal note on skills written by AI agents, and the open simulation standards they need
 - [ROS Simulation Interfaces explained](https://adamdbrw.github.io/ros-simulation-interfaces.html): what they are, supported simulators, who created them
 - [REP 158 explained](https://adamdbrw.github.io/rep-158-openusd.html): OpenUSD conventions for robot simulation assets, status and authors
 - [Profile](https://adamdbrw.github.io/): summary, selected work with evidence, career, selected talks, roles
