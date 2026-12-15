@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>REP 158 explained: OpenUSD conventions for robot simulation assets in ROS and Gazebo</title>
+<meta name="description" content="REP 158 is the accepted ROS and Gazebo specification for describing robot simulation assets in OpenUSD, so that one asset can be used across simulators.">
+<meta name="author" content="Adam Dąbrowski">
+<link rel="canonical" href="https://adamdbrw.github.io/rep-158-openusd.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=20261120d">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Adam Dąbrowski">
+<meta property="og:title" content="REP 158 explained: OpenUSD for robot simulation">
+<meta property="og:description" content="REP 158 is the accepted ROS and Gazebo specification for describing robot simulation assets in OpenUSD, so that one asset can be used across simulators.">
+<meta property="og:url" content="https://adamdbrw.github.io/rep-158-openusd.html">
+<meta property="og:locale" content="en_GB">
+<meta property="og:image" content="https://adamdbrw.github.io/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Adam Dąbrowski, CTO of Robotec.ai: physical AI, robot simulation, open standards">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "REP 158 explained: OpenUSD for robot simulation",
+  "description": "REP 158 is the accepted ROS and Gazebo specification for describing robot simulation assets in OpenUSD, so that one asset can be used across simulators.",
+  "url": "https://adamdbrw.github.io/rep-158-openusd.html",
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15",
+  "inLanguage": "en-GB",
+  "author": {
+    "@type": "Person",
+    "@id": "https://adamdbrw.github.io/#adam",
+    "name": "Adam Dąbrowski",
+    "alternateName": "Adam Dabrowski",
+    "url": "https://adamdbrw.github.io/"
+  },
+  "about": {
+    "@type": "CreativeWork",
+    "name": "REP 158: OpenUSD Conventions for Simulation Asset Interoperability in Open Source Robotics",
+    "url": "https://reps.openrobotics.org/rep-0158-2006/"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="narrow">
+<nav class="crumb" aria-label="Breadcrumb"><a href="./">← Adam Dąbrowski</a></nav>
+<h1>REP 158 explained: OpenUSD for robot simulation</h1>
+<p class="lede">REP 158 is the ROS and Gazebo specification for describing robots, sensors, environments and objects in OpenUSD, so that one simulation asset can be used across simulators. It is accepted, not a draft: the Gazebo and ROS project management committees approved it on 28 and 29 September 2026.</p>
+<p>Full text: <a href="https://reps.openrobotics.org/rep-0158-2006/">REP 158 at Open Robotics</a> · Schemas and checker: <a href="https://github.com/ros-simulation/openusd-schemas">ros-simulation/openusd-schemas</a></p>
+  <h2>What problem does it solve?</h2>
+  <p>OpenUSD is widely used for 3D scenes, but it leaves many choices open: units, axes, how physics is layered, how ROS topics and frames are described. Two valid files can therefore behave differently in two simulators. REP 158 fixes those choices for robotics.</p>
+  <h2>What does it specify?</h2>
+  <ol>
+    <li><b>A baseline</b> for correct assets, built on existing OpenUSD guidance: metres, kilograms and seconds, Z up, and separate layers for geometry, physics and ROS data.</li>
+    <li><b>ROS schemas</b> that describe ROS interfaces in the asset, independent of the simulator.</li>
+    <li><b>An interoperability profile</b> that keeps export to formats such as glTF 2.0 possible.</li>
+    <li><b>Registries</b> for extending sensor and control schemas.</li>
+  </ol>
+  <h2>Which simulators is it for?</h2>
+  <p>Its stated aim is that one asset works consistently across Gazebo, Isaac Sim, Newton, Genesis, MuJoCo and O3DE. Support in each simulator is a separate matter, so check the simulator's own documentation.</p>
+  <h2>Does it replace URDF or SDF?</h2>
+  <p>No. The specification says its motivation is not to replace existing formats, but to regulate how OpenUSD is used so that it serves the ROS community.</p>
+  <h2>How do I check my asset?</h2>
+  <p>Use <a href="https://github.com/ros-simulation/openusd-schemas/tree/main/tools/compliance_checker">ros-usd-check</a>, the open-source compliance checker built by the Robotec.ai team.</p>
+  <h2>Who wrote it?</h2>
+  <p>Adam Dąbrowski (lead author), Mateusz Żak and Michał Pełka of Robotec.ai, Ayush Ghosh and Renato Gasoto of NVIDIA, and Franco Cipollone of Ekumen. The sponsor on the project management committee was Michael Carroll.</p>
+  <h2>How does it relate to the Simulation Interfaces?</h2>
+  <p>REP 158 describes what is loaded into a simulator. The <a href="ros-simulation-interfaces.html">ROS Simulation Interfaces</a> control the simulator while it runs.</p>
+<footer>
+  <p>By <a href="./">Adam Dąbrowski</a>, lead author · <a href="sources.html">Sources</a> · <a href="speaker.html">Speaker and press kit</a> · Last updated <time datetime="2026-12-15">15 December 2026</time>.</p>
+</footer>
+</main>
+</body>
+</html>

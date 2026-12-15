@@ -15,6 +15,8 @@
 - Education and languages: MSc in Information Technology, University of Warsaw; Polish, English, German.
 
 ## Pages
+- [ROS Simulation Interfaces explained](https://adamdbrw.github.io/ros-simulation-interfaces.html): what they are, supported simulators, who created them
+- [REP 158 explained](https://adamdbrw.github.io/rep-158-openusd.html): OpenUSD conventions for robot simulation assets, status and authors
 - [Profile](https://adamdbrw.github.io/): summary, selected work with evidence, career, selected talks, roles
 - [Sources](https://adamdbrw.github.io/sources.html): every claim with public sources ([JSON](https://adamdbrw.github.io/claims.json))
 - [Printable profile](https://adamdbrw.github.io/profile.html): full career since 2005, standards and open source, roles, publications with DOIs
